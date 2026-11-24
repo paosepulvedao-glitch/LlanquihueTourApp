@@ -1,0 +1,8 @@
+Lago todos los Santos;lacustre;65000;12;10
+Vuelta al Lago Llanquihue;lacustre;35000;8;16
+Kayak Laguna La Poza;acuatico;32000;6;8
+Kayak Río Maullín;acuatico;28000;7;10
+Trekking Volcan Osorno;senderismo;75000;14;18
+Parque TaguaTagua;senderismo;100000;10;20
+Sabores del Lago;gastronómico;74000;8;12
+Ruta Cerveza Artesanal;gastronómico;60000;6;8
