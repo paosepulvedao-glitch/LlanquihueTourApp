@@ -1,6 +1,6 @@
 package com.llanquihuetour.data;
 
-import com.llanquihuetour.model.Tour;
+import com.llanquihuetour.model.ServicioTuristico;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -11,16 +11,16 @@ import java.util.ArrayList;
 
 /**
  * Clase encargada de leer los datos de los tours desde un archivo de texto
- * y convertirlos en objetos {@link Tour}.
+ * y convertirlos en objetos {@link ServicioTuristico}.
  * Cada línea del archivo debe tener el formato:
  * nombre;tipo;precio;duracion;cupos
  */
 
 public class GestorTour {
 
-    public ArrayList<Tour> cargarTour(Path rutaArchivo) throws IOException {
+    public ArrayList<ServicioTuristico> cargarTour(Path rutaArchivo) throws IOException {
 
-        ArrayList<Tour> listaDeTours = new ArrayList<>();
+        ArrayList<ServicioTuristico> listaDeTours = new ArrayList<>();
 
         try (BufferedReader lector = Files.newBufferedReader(rutaArchivo, StandardCharsets.UTF_8)) {
             String linea;
@@ -48,7 +48,7 @@ public class GestorTour {
                     int duracion = Integer.parseInt(campos[3].trim());
                     int cupos = Integer.parseInt(campos[4].trim());
 
-                    Tour tour = new Tour(nombre, tipo, precio, duracion, cupos);
+                    ServicioTuristico tour = new ServicioTuristico(nombre, tipo, precio, duracion, cupos);
                     listaDeTours.add(tour);
                 } catch (IllegalArgumentException e) {
                     System.err.println("Se omite la línea " + numeroLinea + ": " + e.getMessage());

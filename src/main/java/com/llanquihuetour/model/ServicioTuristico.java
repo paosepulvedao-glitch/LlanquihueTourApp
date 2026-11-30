@@ -1,9 +1,9 @@
 package com.llanquihuetour.model;
 
-public class Tour {
+public class ServicioTuristico {
 
     /**
-     * Clase donde se almacenan los atributos de Tour y dentro de los setters y getters se realizan
+     * Clase donde se almacenan los atributos de ServicioTuristico y dentro de los setters y getters se realizan
      * excepciones para validar datos correctamente
      */
 
@@ -11,16 +11,16 @@ public class Tour {
     private String nombre;
     private String tipo;
     private int precio;
-    private int duracion;
+    private int duracionHoras;
     private int cupos;
 
     //CONSTRUCTOR CLASE
-    public Tour(String nombre, String tipo, int precio, int duracion, int cupos){
-        this.nombre = nombre;             //nombre completo de la actividad
-        this.tipo = tipo;                 //puede ser senderismo, gastromico, acuatico, etc.
-        this.precio = precio;             //precio en $ por persona
-        this.duracion = duracion;         //duracion de la actividad en horas
-        this.cupos = cupos;               //cupos por activdad
+    public ServicioTuristico(String nombre, String tipo, int precio, int duracion, int cupos){
+        setNombre(nombre);            //nombre completo de la actividad
+        setTipo(tipo);                 //puede ser senderismo, gastromico, acuatico, etc.
+        setPrecio(precio);      //precio en $ por persona
+        setDuracionHoras(duracion);         //duracion de la actividad en horas
+        setCupos(cupos);               //cupos por activdad
     }
 
     //GETTERS Y SETTERS
@@ -30,7 +30,7 @@ public class Tour {
 
     public void setNombre (String nombre){
         if(nombre == null || nombre.isBlank()){
-            throw new IllegalArgumentException("El nombre del Tour no puede estar vacío");
+            throw new IllegalArgumentException("El nombre del ServicioTuristico no puede estar vacío");
         }
         this.nombre = nombre.trim();
     }
@@ -54,15 +54,15 @@ public class Tour {
         this.precio = precio;
     }
 
-    public int getDuracion () {
-        return duracion;
+    public int getDuracionHoras() {
+        return duracionHoras;
     }
 
-    public void setDuracion ( int duracion){
-        if(duracion <= 0 ) {
+    public void setDuracionHoras(int duracionHoras){
+        if(duracionHoras <= 0 ) {
             throw new IllegalArgumentException("La duración del tour no puede ser 0 o negativo");
         }
-        this.duracion = duracion;
+        this.duracionHoras = duracionHoras;
     }
 
     public int getCupos () {
@@ -77,7 +77,7 @@ public class Tour {
     //TO STRING
     @Override
     public String toString () {
-        return nombre + " | " + tipo + " | $" + precio + " por persona | " + duracion + " horas | cupos: " + cupos;
+        return nombre + " | " + tipo + " | $" + precio + " por persona | " + duracionHoras + " horas | cupos: " + cupos;
     }
 
 }

@@ -1,5 +1,5 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Evaluacion Sumativa Semana 5 – Desarrollo Orientado a Objetos I - LlanquihueTourApp2
+# 🧠 Evaluacion Formativa Semana 6 – Desarrollo Orientado a Objetos I - LlanquihueTourApp3
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** Paola Sepulveda Olivares
@@ -10,14 +10,11 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a mi tarea sumativa correspondiente a la semana 5 del actual 
-bimestre, Trata de la lectura de datos a partir de un archivo .txt y xlsx para instanciar objetos
-que serán almacenados en una colección tipo ArrayList, con el fin de poder gestionar de manera
-eficiente la información de sus tours (tours y trabajadores), con el fin de consultar datos de
-manera eficiente y automatizar tareas básicas como búsquedas o filtrados. También se agregó 
-Maven para poder agregar a la librería apache POI, lo que nos servía para poder leer
-archivos xlsx, y terminar construyendo un archivo jar ejecutable del proyecto.
-
+Este proyecto corresponde a mi tarea formtaiva correspondiente a la semana 6 del actual 
+bimestre, Trata de una implementacion de clases y sub clases que extienden su funcionalidad, aplicando conceptos
+como herencia, sobreescritura de metodos y composicion entre als clases. La jerarquia entre las clases nos permite 
+que los servicios turisticos y las operaciones digitales de LlanquihueTourApp este mas organizado y que se pueda
+ampliar el sisitema a futuro con nuevos tipos de servicios.
 ---
 
 ## 🧱 Estructura general del proyecto
@@ -27,11 +24,16 @@ archivos xlsx, y terminar construyendo un archivo jar ejecutable del proyecto.
 📁 main/
 📁 java/      
 ├──com.llanquihuetour
-├───────── data/              
+├───────── data/ 
+├─────────────── GestorServicios.java             
 ├─────────────── GestorTour.java
 ├─────────────── GestorTrabajadores.java
 ├───────── model/    
-├─────────────── Tour.java
+├─────────────── ExcursionCultural.java
+├─────────────── PaseoLacustre.java
+├─────────────── Reserva.java
+├─────────────── RutaGastronomica.java
+├─────────────── ServicioTuristico.java
 ├─────────────── Trabajadores.java
 ├───────── ui/ 
 ├─────────────── Main.java
@@ -54,7 +56,7 @@ git clone https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTo
 
 2. Abre el proyecto en IntelliJ IDEA.
 
-3. Ejecuta el archivo `Main.java` desde el paquete `ui`. También se puede ejecutar abriendo
+3. Ejecuta el archivo `GestorServicios.java` desde el paquete `ui`. También se puede ejecutar abriendo
    el archivo .jar dentro de la carpeta target.(Se requiere JDK 27 o más).
 
 4. Sigue las instrucciones en consola o en la interfaz gráfica (si corresponde).
@@ -63,7 +65,7 @@ git clone https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTo
 ---
 
 **Repositorio GitHub:** \https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTour
-**Fecha de entrega:** \[23/11/2026]
+**Fecha de entrega:** \[30/11/2026]
 
 ---
 
