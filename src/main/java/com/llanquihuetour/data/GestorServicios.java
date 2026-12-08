@@ -5,9 +5,14 @@ import com.llanquihuetour.model.*;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.List;
 
 
 public class GestorServicios {
+
+
+    private List<ServicioTuristico> servicios = new ArrayList<>();
+
 
     public void ejecutarConsultas() {
 
@@ -156,6 +161,24 @@ public class GestorServicios {
         ExcursionCultural excursioncultural2 = new ExcursionCultural("Historia de Llanquihue", "excursion", 20000, 3, 15, "Museo Llanquihue");
 
         return new ServicioTuristico[] { rutagastronomica1, rutagastronomica2, paseolacustre1, paseolacustre2, excursioncultural1, excursioncultural2};
+    }
+
+
+    /**
+     * Carga la colección polimórfica con 2 objetos de las tres subclases.
+     * Todos se guardan como ServicioTuristico, aunque cada uno sea una subclase distinta.
+     */
+    public void cargarServicios() {
+        servicios.add(new RutaGastronomica("Ruta Cerveza Artesanal", "gastronomico", 60000, 6, 8, 4));
+        servicios.add(new RutaGastronomica("Sabores del Lago", "gastronomico", 74000, 8, 12, 5));
+        servicios.add(new PaseoLacustre("Lago Todos los Santos", "lacustre", 65000, 12, 10, "Bote"));
+        servicios.add(new PaseoLacustre("Vuelta al Lago Llanquihue", "lacustre", 35000, 8, 16, "Barco mediano"));
+        servicios.add(new ExcursionCultural("Paseo Volcan Osorno", "excursion", 45000, 12, 8, "Volcan Osorno"));
+        servicios.add(new ExcursionCultural("Historia de Llanquihue", "excursion", 20000, 3, 15, "Museo Llanquihue"));
+    }
+
+    public List<ServicioTuristico> getServicios() {
+        return servicios;
     }
 
 }

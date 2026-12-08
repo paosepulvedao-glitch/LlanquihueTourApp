@@ -74,6 +74,20 @@ public class ServicioTuristico {
     }
 
 
+    //MOSTRAR INFORMACION
+    /**
+     * Muestra por consola los datos comunes a todos los servicios turísticos.
+     * Las subclases lo sobrescriben con @Override y llaman a super.mostrarInformacion()
+     * para agregar sus datos específicos.
+     */
+    public void mostrarInformacion() {
+        System.out.println("Servicio: " + nombre);
+        System.out.println("Tipo: " + tipo);
+        System.out.println("Precio: $" + precio + " por persona");
+        System.out.println("Duración: " + duracionHoras + " horas");
+        System.out.println("Cupos: " + cupos);
+    }
+
     //TO STRING
     @Override
     public String toString () {

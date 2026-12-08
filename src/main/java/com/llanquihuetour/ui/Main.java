@@ -20,11 +20,17 @@ public class Main {
         System.out.println("\n");
         System.out.println(" EJEMPLOS DE LAS SUBCLASES ");
 
-        // Paso 3: mostrar los objetos de las subclases con su toString()
 
-        for (ServicioTuristico servicio : gestor.crearServicios()) {
-            System.out.println(servicio);
+        // Se carga la colección polimórfica con objetos de las tres subclases
+        gestor.cargarServicios();
+
+        /**
+         * Recorrido: un for-each sobre gestor.getServicios() usa una variable de tipo ServicioTuristico
+         * y llama a servicio.mostrarInformacion().
+         */
+        for (ServicioTuristico servicio : gestor.getServicios()) {
+            servicio.mostrarInformacion();
+            System.out.println();
         }
-
     }
 }

@@ -9,6 +9,19 @@ public class ExcursionCultural extends ServicioTuristico{
         this.lugarHistorico = lugarHistorico;
     }
 
+
+    //TO STRING
+    /**
+     * Imprime un encabezado con su tipo, llama a super.mostrarInformacion() para reutilizar
+     * los datos comunes y agrega su atributo propio (lugar histórico)
+     */
+    @Override
+    public void mostrarInformacion() {
+        System.out.println("--- Excursión Cultural ---");
+        super.mostrarInformacion();
+        System.out.println("Lugar histórico: " + lugarHistorico);
+    }
+
     @Override
     public String toString() {
         return super.toString() + " | Lugar Historico: " + lugarHistorico;

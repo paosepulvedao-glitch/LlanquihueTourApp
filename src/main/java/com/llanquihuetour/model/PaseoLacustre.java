@@ -9,6 +9,18 @@ public class PaseoLacustre extends ServicioTuristico{
         this.tipoEmbarcacion = tipoEmbarcacion;
     }
 
+    //TO STRING
+    /**
+     * Imprime un encabezado con su tipo, llama a super.mostrarInformacion() para reutilizar
+     * los datos comunes y agrega su atributo propio (tipo de embarcación)
+     */
+    @Override
+    public void mostrarInformacion() {
+        System.out.println("--- Paseo Lacustre ---");
+        super.mostrarInformacion();
+        System.out.println("Tipo de embarcación: " + tipoEmbarcacion);
+    }
+
     @Override
     public String toString() {
         return super.toString() + " | Tipo de Embarcacion: " + tipoEmbarcacion;

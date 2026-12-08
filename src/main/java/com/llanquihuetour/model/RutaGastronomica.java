@@ -20,6 +20,19 @@ public class RutaGastronomica extends ServicioTuristico {
         this.numeroDeParadas = numeroDeParadas;
     }
 
+
+    //TO STRING
+    /**
+     * Imprime un encabezado con su tipo, llama a super.mostrarInformacion() para reutilizar
+     * los datos comunes y agrega su atributo propio (número de paradas)
+     */
+    @Override
+    public void mostrarInformacion() {
+        System.out.println("--- Ruta Gastronómica ---");
+        super.mostrarInformacion();
+        System.out.println("Número de paradas: " + numeroDeParadas);
+    }
+
         @Override
         public String toString () {
             return super.toString() + " | paradas: " + numeroDeParadas;
