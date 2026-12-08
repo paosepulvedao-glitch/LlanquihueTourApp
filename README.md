@@ -55,7 +55,7 @@ nuevos tipos de servicios sin modificar el codigo existente.
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTour.git
+git clone https://github.com/paosepulvedao-glitch/LlanquihueTourApp.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -68,7 +68,7 @@ git clone https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTo
 
 ---
 
-**Repositorio GitHub:** https://github.com/paosepulvedao-glitch/Sumativa2_Semana5_LlanquihueTour
+**Repositorio GitHub:** https://github.com/paosepulvedao-glitch/LlanquihueTourApp
 **Fecha de entrega:** \[07/12/2026]
 
 ---
