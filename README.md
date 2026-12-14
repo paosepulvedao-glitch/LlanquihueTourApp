@@ -1,5 +1,5 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
-# 🧠 Evaluacion Formativa Semana 8 – Desarrollo Orientado a Objetos I - LlanquihueTourApp
+# 🧠 Evaluacion Sumativa Semana 8 – Desarrollo Orientado a Objetos I - LlanquihueTourApp
 
 ## 👤 Autor del proyecto
 - **Nombre completo:** Paola Sepulveda Olivares
