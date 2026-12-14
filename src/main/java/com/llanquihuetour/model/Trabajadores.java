@@ -1,6 +1,6 @@
 package com.llanquihuetour.model;
 
-public class Trabajadores {
+public class Trabajadores implements Registrable {
 
     private String nombre;
     private String idioma;
@@ -69,6 +69,14 @@ public class Trabajadores {
             throw new IllegalArgumentException("El sueldo debe ser mayor a 0");
         }
         this.sueldo = sueldo;
+    }
+
+    //TO STRING
+
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Trabajador] " + nombre + " | " + cargo + " | idiomas: " + idioma);
     }
 
     @Override

@@ -3,6 +3,8 @@ package com.llanquihuetour.ui;
 import com.llanquihuetour.data.GestorServicios;
 import com.llanquihuetour.model.ServicioTuristico;
 
+import javax.swing.*;
+
 
 /**
  *Esta es la clase main donde se llama a GestorServicios
@@ -12,6 +14,9 @@ import com.llanquihuetour.model.ServicioTuristico;
 public class Main {
 
     public static void main(String[] args) {
+
+
+        SwingUtilities.invokeLater(() -> new VentanaPrincipal().setVisible(true));
 
         GestorServicios gestor = new GestorServicios();
 
@@ -31,6 +36,7 @@ public class Main {
         for (ServicioTuristico servicio : gestor.getServicios()) {
             servicio.mostrarInformacion();
             System.out.println();
+
         }
     }
 }

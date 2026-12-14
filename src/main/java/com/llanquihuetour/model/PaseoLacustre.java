@@ -21,6 +21,12 @@ public class PaseoLacustre extends ServicioTuristico{
         System.out.println("Tipo de embarcación: " + tipoEmbarcacion);
     }
 
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Paseo Lacustre] " + getNombre() + " | embarcación: " + tipoEmbarcacion + " | $" + getPrecio() + " por persona");
+    }
+
     @Override
     public String toString() {
         return super.toString() + " | Tipo de Embarcacion: " + tipoEmbarcacion;

@@ -22,6 +22,12 @@ public class ExcursionCultural extends ServicioTuristico{
         System.out.println("Lugar histórico: " + lugarHistorico);
     }
 
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Excursión Cultural] " + getNombre() + " | lugar: " + lugarHistorico + " | $" + getPrecio() + " por persona");
+    }
+
     @Override
     public String toString() {
         return super.toString() + " | Lugar Historico: " + lugarHistorico;

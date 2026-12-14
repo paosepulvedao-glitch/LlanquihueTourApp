@@ -1,6 +1,6 @@
 package com.llanquihuetour.model;
 
-public class ServicioTuristico {
+public class ServicioTuristico implements Registrable {
 
     /**
      * Clase donde se almacenan los atributos de ServicioTuristico y dentro de los setters y getters se realizan
@@ -89,10 +89,18 @@ public class ServicioTuristico {
     }
 
     //TO STRING
+
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Servicio Turístico] " + nombre + " | " + tipo + " | $" + precio + " por persona");
+    }
+
     @Override
     public String toString () {
         return nombre + " | " + tipo + " | $" + precio + " por persona | " + duracionHoras + " horas | cupos: " + cupos;
     }
 
 }
+
 

@@ -1,6 +1,6 @@
 package com.llanquihuetour.model;
 
-public class Reserva {
+public class Reserva implements Registrable {
 
     //ATRIBUTOS CLASE
     private String nombreCliente;
@@ -56,6 +56,15 @@ public class Reserva {
         return tour.getPrecio() * cantidadPersonas;
     }
 
+
+
+    //TO STRING
+
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Reserva] " + nombreCliente + " | " + cantidadPersonas + " personas | " + tour.getNombre() + " | total: $" + calcularTotal());
+    }
 
     @Override
     public String toString() {

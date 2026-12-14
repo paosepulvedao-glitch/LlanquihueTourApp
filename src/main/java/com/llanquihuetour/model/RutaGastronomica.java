@@ -33,6 +33,12 @@ public class RutaGastronomica extends ServicioTuristico {
         System.out.println("Número de paradas: " + numeroDeParadas);
     }
 
+    //MOSTRAR RESUMEN (contrato de la interfaz Registrable)
+    @Override
+    public void mostrarResumen() {
+        System.out.println("[Ruta Gastronómica] " + getNombre() + " | " + numeroDeParadas + " paradas | $" + getPrecio() + " por persona");
+    }
+
         @Override
         public String toString () {
             return super.toString() + " | paradas: " + numeroDeParadas;
